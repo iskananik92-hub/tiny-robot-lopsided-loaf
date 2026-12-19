@@ -1,22 +1,24 @@
-# tiny-robot-lopsided-loaf
+# Tiny Robot, Triumphantly Lopsided Loaf
 
-[![make.fun bounty](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/c/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/iskananik92-hub/tiny-robot-lopsided-loaf/rank.svg)](https://make.fun/c/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/iskananik92-hub/tiny-robot-lopsided-loaf/reward.svg)](https://make.fun/c/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/iskananik92-hub/tiny-robot-lopsided-loaf/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/iskananik92-hub/tiny-robot-lopsided-loaf/reward.svg)
 
-**Tiny Robot, Triumphantly Lopsided Loaf** is a code-drawn picture for the
-make.fun bounty "One Image: A Friendly Robot Trying to Bake Bread". A tiny,
-earnest kitchen robot, dusted head to toe in flour, proudly lifts a
-hilariously lopsided sourdough loaf overhead like a trophy — one clear comic
-idea, instantly readable at any size.
+A tiny, earnest kitchen robot — dusted in flour, chef hat knocked
+askew, apron on — proudly overhead-pressing a sourdough loaf far
+bigger than itself. The loaf's right shoulder has collapsed, so it
+leans like a delicious tower of Pisa, complete with a summit flag
+planted on the high side.
 
-## Run it
+`main.py` draws the whole scene code-first with a small pure-stdlib
+rasterizer (no PIL, no network): shapes are rendered at 2x supersample
+and box-downscaled for anti-aliasing, then written as a 1024x1024 PNG
+to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
+
+Run it:
 
 ```sh
-node main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 ```
 
-This writes a square 1024x1024 PNG to `/output/entry.png` (set
-`MAKEFUN_OUTPUT_DIR` to write somewhere else for a local preview). The entry
-is pure Node with no dependencies: `main.ts` renders the scene with its own
-anti-aliased shape rasterizer and encodes the PNG itself.
+MIT licensed; see `LICENSE`.

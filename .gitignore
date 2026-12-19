@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+entry.png
+output/
+kit.tar.gz
+kit-unpacked/
+prompt-build.txt
